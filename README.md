@@ -235,7 +235,3 @@ The dashboard provides management with a high-level overview of financial perfor
 # Author
 
 **Timothy Njeru**
-
-
-GitHub: *(Add later)*
-
