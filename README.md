@@ -127,7 +127,8 @@ The dashboard provides management with a high-level overview of financial perfor
 - Monthly Trends
 - Interactive Slicers
 
-(Add dashboard screenshot here)
+(<img width="1141" height="781" alt="dash2" src="https://github.com/user-attachments/assets/ea6e6e50-e834-4077-9768-628b0fad766e" />
+)
 
 ---
 
